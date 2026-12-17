@@ -1,0 +1,4 @@
+GET /index.html 200
+GET /login 404
+POST /api 500
+GET /about 200
